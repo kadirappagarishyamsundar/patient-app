@@ -1,6 +1,6 @@
 # Patient Admission Management App
 
-**Live link:** ADD_YOUR_RENDER_URL
+**Live link:** https://patient-app-0488.onrender.com/
 
 ## Tech stack
 React 18 (Vite), Python Flask, SQLAlchemy, PostgreSQL (SQLite for local runs), Docker on Render.
