@@ -14,7 +14,8 @@ FIELDS = ["name", "age", "gender", "ward", "department", "doctor", "admission_da
 
 app = Flask(__name__, static_folder="../frontend/dist", static_url_path="")
 url = os.getenv("DATABASE_URL", "sqlite:///patients.db")
-app.config["SQLALCHEMY_DATABASE_URI"] = url.replace("postgres://", "postgresql://", 1)
+url = re.sub(r"^postgres(ql)?(\+\w+)?://", "postgresql+psycopg2://", url)
+app.config["SQLALCHEMY_DATABASE_URI"] = url
 app.config["SQLALCHEMY_ENGINE_OPTIONS"] = {"pool_pre_ping": True}
 db = SQLAlchemy(app)
 
