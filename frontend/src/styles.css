@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f3f6f8; color: #17252f; }
+main { max-width: 1000px; margin: auto; padding: 16px; }
+.card { background: #fff; border: 1px solid #dde5ea; border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+.grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); align-items: start; }
+.grid h2 { grid-column: 1 / -1; margin: 0; font-size: 1.1rem; }
+label { font-size: .85rem; font-weight: 600; }
+input, select { display: block; width: 100%; padding: 9px; margin-top: 4px; border: 1px solid #b9c7d0; border-radius: 6px; font-size: 1rem; background: #fff; }
+small, .danger { color: #b42318; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; align-self: end; }
+button { padding: 9px 14px; border: 1px solid #0b6e75; border-radius: 6px; background: #0b6e75; color: #fff; cursor: pointer; }
+button.plain { background: #fff; color: #0b6e75; }
+button.danger { background: #fff; border-color: #b42318; }
+.list { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.list p { margin: 4px 0; }
+.list h3 { margin: 0 0 8px; overflow-wrap: anywhere; }
+.badge { font-size: .7rem; padding: 3px 8px; border-radius: 99px; background: #d9f2e3; }
+.badge.Discharged { background: #e7eaee; }
+.message { background: #e6f1f2; padding: 10px; border-radius: 6px; }
